@@ -26,3 +26,9 @@ Sistema de escritorio desarrollado en C# para la gestión integral de un taller 
 1. Clonar el repositorio:
    ```bash
    git clone https://github.com/juanlevrero31/SerlevComputers-Eclipse.git
+
+2. Abrir la carpeta del proyecto en tu IDE (Visual Studio Code o Eclipse).
+3. Restaurar los paquetes de NuGET
+   dotnet restore
+4. Ejecutar la aplicación
+   dotnet run
