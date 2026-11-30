@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- AGREGA ESTA LÍNEA PARA EL ICONO DEL .EXE -->
+    <ApplicationIcon>Resources\SERLEV.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Para la base de datos -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Recursos incrustados con NOMBRE FIJO (para que siempre se llamen igual) -->
+    <EmbeddedResource Include="Resources\SERLEV.png">
+      <LogicalName>SerlevComputers.Resources.SERLEV.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\SERLEV.ico">
+      <LogicalName>SerlevComputers.Resources.SERLEV.ico</LogicalName>
+    </EmbeddedResource>
+    
+    <!-- Copiar la base de datos al compilar -->
+    <None Update="taller_completo.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
